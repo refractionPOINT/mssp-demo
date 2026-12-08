@@ -1,4 +1,12 @@
 # LimaCharlie MSSP Demo Repo
+
+> [!WARNING]
+> **This repository is deprecated and archived.** It predates the Git Sync extension and uses the CLI's older configuration layout. For managing many organizations as code, follow the official documentation instead:
+>
+> - [Tutorial: Run Your MSSP from Git with Git Sync](https://docs.limacharlie.io/1-getting-started/mssp-iac-tutorial/)
+> - [So You Want to Start an MSSP — A LimaCharlie Walkthrough](https://docs.limacharlie.io/1-getting-started/mssp-walkthrough/)
+> - [Designing Access for Multi-Org Deployments](https://docs.limacharlie.io/7-administration/access/designing-access/) (root account, staff Organization Groups, break-glass access)
+
 Example repository demonstrating an MSSP setup with LimaCharlie.
 
 If you are not an MSSP, this structure still describes a recommended setup
